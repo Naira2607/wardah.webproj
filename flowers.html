@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers - Wardah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Wardah</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="flowers.html" class="current">Flowers</a>
+      <a href="meanings.html">Flower Meanings</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html">Order</a>
+      <span class="nav-counter">Cart: <strong id="cartCount">0</strong></span>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <h2>Our Flowers</h2>
+    <label for="flowerSearch">Search flowers</label>
+    <input type="search" id="flowerSearch" placeholder="Type a flower name...">
+    <p>Fresh flowers, made to order. Pick the ones you like.</p>
+
+    <div class="boxes" id="flowerCatalog">
+
+      <div class="box" data-flower-card>
+        <img src="images/first-blush.jpg" alt="First Blush">
+        <h3>First Blush</h3>
+        <p class="small">Pink roses, baby's breath</p>
+        <p class="price">$38</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+      <div class="box" data-flower-card>
+        <img src="images/grandmas-garden.jpg" alt="Grandma's Garden">
+        <h3>Grandma's Garden</h3>
+        <p class="small">Peach tulips, ranunculus, freesia</p>
+        <p class="price">$42</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+      <div class="box" data-flower-card>
+        <img src="images/quiet-lavender.jpg" alt="Quiet Lavender">
+        <h3>Quiet Lavender</h3>
+        <p class="small">Lavender, lisianthus, eucalyptus</p>
+        <p class="price">$34</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+      <div class="box" data-flower-card>
+        <img src="images/morning-sun.jpg" alt="Morning Sun">
+        <h3>Morning Sun</h3>
+        <p class="small">Sunflowers, daisies, wheat</p>
+        <p class="price">$32</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+      <div class="box" data-flower-card>
+        <img src="images/fresh-start.jpg" alt="Fresh Start">
+        <h3>Fresh Start</h3>
+        <p class="small">White lilies, jasmine, green leaves</p>
+        <p class="price">$40</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+      <div class="box" data-flower-card>
+        <img src="images/im-sorry.jpg" alt="I'm Sorry">
+        <h3>I'm Sorry</h3>
+        <p class="small">Pink peonies, white roses</p>
+        <p class="price">$45</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+
+    </div>
+
+    <section class="saved-section">
+      <h2>Your Favourites</h2>
+      <p id="favoritesEmpty">Your favourite flowers will appear here.</p>
+      <div id="favoritesList" class="boxes"></div>
+    </section>
+
+    <section class="saved-section">
+      <h2>Your Cart</h2>
+      <p id="cartEmpty">Your cart is empty.</p>
+      <div id="cartList"></div>
+      <p id="cartTotal" class="price"></p>
+      <button type="button" id="clearCart" class="remove-order">Clear cart</button>
+      <a href="order.html" class="button">Proceed to order</a>
+    </section>
+
+    <p class="section-link">
+      <a href="order.html" class="button">Order flowers</a>
+    </p>
+
+  </main>
+
+  <footer>
+    <p>Wardah Flower Shop | 7 Garden Street, Cairo | +20 100 000 0000</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wardah Flower Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Wardah</h1>
+    <nav>
+      <a href="index.html" class="current">Home</a>
+      <a href="flowers.html">Flowers</a>
+      <a href="meanings.html">Flower Meanings</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html">Order</a>
+      <span class="nav-counter">Cart: <strong id="cartCount">0</strong></span>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="intro">
+      <h2>Fresh flowers for every occasion</h2>
+      <p>
+        Wardah is a small flower shop in Cairo. We make every order fresh
+        and deliver it to your door.
+      </p>
+      <a href="flowers.html" class="button">See our flowers</a>
+    </div>
+
+    <h2>How it works</h2>
+    <p>1. Choose your flowers from our collection.</p>
+    <p>2. Write the message you want on the card.</p>
+    <p>3. We make it fresh and deliver it on the day you choose.</p>
+
+    <h2>Popular this month</h2>
+    <div class="boxes">
+      <div class="box" data-flower-card>
+        <img src="images/first-blush.jpg" alt="First Blush">
+        <h3>First Blush</h3>
+        <p>Pink roses and baby's breath.</p>
+        <p class="price">$38</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+      <div class="box" data-flower-card>
+        <img src="images/quiet-lavender.jpg" alt="Quiet Lavender">
+        <h3>Quiet Lavender</h3>
+        <p>Lavender and eucalyptus.</p>
+        <p class="price">$34</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+      <div class="box" data-flower-card>
+        <img src="images/morning-sun.jpg" alt="Morning Sun">
+        <h3>Morning Sun</h3>
+        <p>Sunflowers and daisies.</p>
+        <p class="price">$32</p>
+        <div class="card-actions"><button type="button" class="button add-cart" data-action="add-cart">Add to cart</button><button type="button" class="favorite-button" data-action="favorite">♡ Favourite</button></div>
+      </div>
+    </div>
+
+    <section class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">How can I place an order?</button>
+        <p class="faq-answer" hidden>Choose your flowers, then open the Order page and complete the form.</p>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Can I choose a delivery date?</button>
+        <p class="faq-answer" hidden>Yes. You can select your preferred delivery date in the order form.</p>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Can I add a personal message?</button>
+        <p class="faq-answer" hidden>Yes. Write your message in the card message field when placing an order.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Wardah Flower Shop | 7 Garden Street, Cairo | +20 100 000 0000</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
